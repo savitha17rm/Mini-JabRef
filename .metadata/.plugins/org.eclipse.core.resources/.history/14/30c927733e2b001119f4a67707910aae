@@ -1,9 +1,0 @@
-/**
- * 
- */
-/**
- * 
- */
-module MiniJabref {
-	requires java.sql;
-}
